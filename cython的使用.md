@@ -70,6 +70,17 @@ def py_add(int a, int b):
 
 编译后会在当前目录生成 `hello.cpython-3x-*.so`（Linux/macOS）或 `hello.pyd`（Windows），直接 `import hello` 即可使用。
 
+# 在pycharm中安装cython不成功
+
+这是 Python 开发的最佳实践。你应该为你的项目创建一个独立的虚拟环境，而不是使用系统的 Python。
+点击 OK​ 关闭当前弹窗。
+在 PyCharm 右下角（或设置 -> 项目 -> Python 解释器），找到当前使用的解释器。
+点击它，选择 Add Interpreter（添加解释器）​ -> Virtualenv Environment（虚拟环境）。
+创建一个新的虚拟环境（例如命名为 my_crispr_project）。
+在新的虚拟环境下，再次打开包管理器安装 cython，就不会报错了。
+
+
+
 # 为什么我pycharm直接运行setup.py会报错
 
 
